@@ -1,23 +1,49 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>abelguerra.com.br — Página de teste</title>
-  <style>
-    body { font-family: system-ui, -apple-system, Arial, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f6f6f3; color: #1a1a1a; text-align: center; padding: 24px; }
-    main { max-width: 560px; }
-    h1 { font-size: 2.2rem; margin-bottom: 8px; }
-    p { color: #555; line-height: 1.6; }
-    .badge { display: inline-block; background: #1a1a1a; color: #fff; padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 16px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abel Guerra — Blog</title>
+<meta name="description" content="Blog do Abel Guerra: notas curtas sobre sites rápidos, GitHub Pages e Cloudflare.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <span class="badge">Página de teste</span>
-    <h1>abelguerra.com.br</h1>
-    <p>Site hospedado no GitHub Pages, com domínio gerenciado na Cloudflare.</p>
-    <p>Se você está vendo esta página, o deploy e o DNS estão funcionando.</p>
-  </main>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/">Abel Guerra</a>
+<nav><a href="/">Início</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+</div>
+</header>
+<main class="wrap">
+<section class="intro">
+<h1>Blog</h1>
+<p>Notas curtas, sem enrolação. Página leve, sem JavaScript, sem imagens e sem fontes externas — feita para carregar rápido.</p>
+</section>
+<article class="post">
+<time datetime="2026-12-05">5 de dezembro de 2026</time>
+<h2><a href="#como-deixar-um-site-rapido">Como deixar um site rápido</a></h2>
+<p>Menos é mais: HTML enxuto, um CSS pequeno, nada de JavaScript desnecessário e nenhuma fonte externa. Cada requisição a menos é tempo ganho no carregamento.</p>
+<a class="more" href="#como-deixar-um-site-rapido">Ler mais →</a>
+</article>
+<article class="post">
+<time datetime="2026-12-05">5 de dezembro de 2026</time>
+<h2><a href="#github-pages-cloudflare">GitHub Pages + Cloudflare</a></h2>
+<p>Site estático no GitHub Pages, domínio na Cloudflare e HTTPS pelo proxy. Simples de manter, barato de hospedar e rápido para quem visita.</p>
+<a class="more" href="#github-pages-cloudflare">Ler mais →</a>
+</article>
+<article class="post">
+<time datetime="2026-12-04">4 de dezembro de 2026</time>
+<h2><a href="#primeiro-post">Primeiro post</a></h2>
+<p>Este é o primeiro post do blog. A ideia é testar a velocidade da página e, depois, publicar textos curtos e diretos por aqui.</p>
+<a class="more" href="#primeiro-post">Ler mais →</a>
+</article>
+<section class="about" id="sobre">
+<h2>Sobre</h2>
+<p>Blog pessoal do Abel Guerra, hospedado no GitHub Pages em abelguerra.com.br.</p>
+</section>
+</main>
+<footer class="site-footer" id="contato">
+<div class="wrap"><p>© 2026 Abel Guerra · abelguerra.com.br</p></div>
+</footer>
 </body>
 </html>
